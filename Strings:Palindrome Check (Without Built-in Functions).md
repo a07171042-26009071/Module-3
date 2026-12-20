@@ -12,17 +12,21 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
-
+```python
 s = "google"
-
 rev = s[::-1]
-
 if s == rev:
-    print("The string is a palindrome")
+    print(f"{s} is a palindrome")
 else:
-    print("The string is not a palindrome")
+    print(f"{s} is not a palindrome")
+```
 
 ## Output
-The string is not a palindrome
+
+```text
+google is not a palindrome
+```
+
 ## Result
-Thus, the Python program to check whether the string "google" is a palindrome using string slicing was successfully executed.
+
+The Python program checking whether `"google"` is a palindrome using string slicing was executed and verified successfully.
